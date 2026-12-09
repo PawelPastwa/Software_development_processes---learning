@@ -1,0 +1,10 @@
+{
+  "clientDetails": {
+    "firstName": "John",
+    "lastName": "Wayne"
+  },
+  "clientContacts": {
+    "email": "email@host.com",
+    "phone": "+81 262525255"
+  }
+}
